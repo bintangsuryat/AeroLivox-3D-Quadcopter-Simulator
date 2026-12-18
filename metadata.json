@@ -1,0 +1,6 @@
+{
+  "name": "AeroLivox 3D — Quadcopter LiDAR & ArduPilot AHRS Simulator",
+  "description": "3D quadcopter flight simulator featuring a Livox Mid-360 LiDAR, stereo depth camera, autonomous orange gate navigation, waypoint mission planning, constant-altitude manual flight, and ArduPilot Mission Planner AHRS instrumentation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
